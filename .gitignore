@@ -1,0 +1,17 @@
+# Never commit runtime data (lives in %APPDATA%\JimWasRecorderSync)
+settings.json
+*.log
+*.log.old
+known_hosts
+id_ed25519
+id_ed25519.pub
+id_*
+askpass.cmd
+*.part
+*.mov
+*.m4a
+*.mp4
+*.caf
+*.wav
+Thumbs.db
+desktop.ini
